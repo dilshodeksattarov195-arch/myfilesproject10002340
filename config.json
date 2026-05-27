@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "searchpync",
+        "uuid": 20517120,
+        "checksum": "uedbj"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
